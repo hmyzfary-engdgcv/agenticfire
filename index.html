@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgenticFire — Curated AI Agents & Autonomous Workflows Directory</title>
+  <meta name="description" content="Discover top AI agents, autonomous workflows, and no-code agent builders. Curated directory with affiliate partnerships and domain acquisition inquiries." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              400: '#fb923c',
+              500: '#f97316',
+              600: '#ea580c',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col selection:bg-brand-500 selection:text-white">
+
+  <!-- Smart Touch #1: Strategic Acquisition & Partnership Top Bar -->
+  <div class="bg-gradient-to-r from-orange-950/80 via-slate-900 to-orange-950/80 border-b border-orange-500/20 text-xs sm:text-sm py-2 px-4 text-center">
+    <span class="text-slate-300">🔥</span>
+    <span class="text-slate-200 font-medium">AgenticFire.com</span>
+    <span class="text-slate-400">is growing in the Agentic AI space —</span>
+    <a href="mailto:hmyzfary@gmail.com?subject=AgenticFire.com%20Inquiry%20(Acquisition%20%2F%20Partnership)" class="text-brand-400 hover:text-brand-300 underline underline-offset-2 font-semibold">
+      Open to acquisition &amp; partnership inquiries →
+    </a>
+  </div>
+
+  <!-- Header -->
+  <header class="border-b border-slate-800/80 bg-slate-950/90 backdrop-blur sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-brand-500/15 border border-brand-500/40 text-lg">🔥</span>
+        <div>
+          <div class="font-bold text-lg tracking-tight text-white">AgenticFire</div>
+          <div class="text-[11px] text-slate-400 -mt-0.5">AI Agents Directory</div>
+        </div>
+      </a>
+
+      <!-- Smart Touch #2: Submit AI Agent CTA -->
+      <div class="flex items-center gap-3">
+        <a href="mailto:hmyzfary@gmail.com?subject=Submit%20an%20AI%20Agent%20to%20AgenticFire" class="px-3.5 py-2 rounded-lg bg-brand-600 hover:bg-brand-500 text-white text-xs sm:text-sm font-semibold transition">
+          + Submit Agent
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero & Controls -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-10">
+    <div class="max-w-3xl mb-8">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-xs text-brand-400 mb-4">
+        <span>Autonomous AI • Workflows • Builders</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-3 leading-tight">
+        Find the sharpest <span class="text-brand-400">AI Agents</span> built to execute.
+      </h1>
+      <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
+        A clean, curated directory of AI agents, multi-agent frameworks, and automation platforms across coding, workflows, sales, and customer support.
+      </p>
+    </div>
+
+    <!-- Search & Category Filter -->
+    <div class="flex flex-col md:flex-row gap-4 justify-between items-stretch md:items-center mb-8">
+      <div id="category-filters" class="flex flex-wrap gap-2">
+        <button data-cat="All" class="cat-btn active px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-brand-600 text-white">All (16)</button>
+        <button data-cat="Workflows" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800">Workflows &amp; Builders</button>
+        <button data-cat="Coding" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800">Coding</button>
+        <button data-cat="Sales & Ops" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800">Sales &amp; Ops</button>
+        <button data-cat="Support & Voice" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800">Support &amp; Voice</button>
+      </div>
+
+      <div class="w-full md:w-72">
+        <input id="search-input" type="text" placeholder="Search agents or tags..." class="w-full px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-500" />
+      </div>
+    </div>
+
+    <!-- Cards Grid -->
+    <div id="tools-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-900 bg-slate-950 py-8 px-4 text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        © <span id="year"></span> <span class="text-slate-300 font-medium">AgenticFire.com</span>. Some outbound links may be affiliate links.
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="mailto:hmyzfary@gmail.com?subject=AgenticFire.com%20Acquisition%20Inquiry" class="hover:text-slate-300">Domain &amp; Site Acquisition</a>
+        <a href="mailto:hmyzfary@gmail.com?subject=AgenticFire%20Featured%20Listing" class="hover:text-slate-300">Featured Listings</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Replace `url` values with your affiliate links once approved
+    const agents = [
+      { name: "n8n", category: "Workflows", tag: "Self-Host / AI Nodes", desc: "Node-based workflow automation with strong AI agent orchestration and custom integrations.", url: "https://n8n.io" },
+      { name: "Make", category: "Workflows", tag: "Visual Automation", desc: "Visual workflow builder connecting apps, webhooks, and AI models into automated pipelines.", url: "https://www.make.com" },
+      { name: "Relevance AI", category: "Workflows", tag: "AI Agent Workforce", desc: "Build and deploy multi-agent teams and AI tools for repetitive business operations.", url:
